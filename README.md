@@ -35,3 +35,7 @@ Before any submission, still to verify/do:
   competition opened, plus the AI coding-agent transcripts of the session
   that built it.
 - Rewards are USDC on Solana; the owner provides the account/wallet.
+
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/Nxbody17/escape-room-game/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/Nxbody17/escape-room-game/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
